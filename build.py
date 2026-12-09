@@ -190,8 +190,7 @@ cats = ''
 menu_ld = {"@context": "https://schema.org", "@type": "Menu", "@id": SITE + "/menu/#menu", "name": "Tandoori Nights menu", "hasMenuSection": []}
 for i, (name, img, blurb, items) in enumerate(MENU):
     rows = ''.join(f'<div class="dish"><div class="dish-line"><h3>{n}</h3><span class="dots"></span><span class="price">${pr}</span></div><p>{d}</p></div>' for n, pr, d in items)
-    photo = pic(img, f'{re.sub("&amp;", "and", name)} at Tandoori Nights') if img else ''
-    cats += f'<section id="{slug(name)}" class="section menu-cat{" linen" if i % 2 else ""}"><div class="wrap side"><div class="stack"><h2>{name}</h2>{f"<p>{blurb}</p>" if blurb else ""}{photo}</div><div class="dishes">{rows}</div></div></section>'
+    cats += f'<section id="{slug(name)}" class="section menu-cat{" linen" if i % 2 else ""}"><div class="wrap side"><div class="stack"><h2>{name}</h2>{f"<p>{blurb}</p>" if blurb else ""}</div><div class="dishes">{rows}</div></div></section>'
     menu_ld["hasMenuSection"].append({"@type": "MenuSection", "name": re.sub('&amp;', '&', name),
         "hasMenuItem": [menu_item_ld(name, n, pr, d) for n, pr, d in items]})
 popular = ''.join(f'<a class="chip" href="/menu/{x["slug"]}/">{x["name"].split(" (")[0]}</a>' for x in DISHES)
@@ -242,7 +241,7 @@ for d in DISHES:
 
 # ---------------- LUNCH BUFFET ----------------
 body = hero('Lunch buffet', 'Indian lunch buffet in Gaithersburg, Monday to Friday.', BUFFET_INTRO) + f'''
-<section class="section-tight wrap two">{pic('spread-hero.jpg', 'Tandoori Nights buffet dishes: tandoori chicken, butter chicken, palak paneer, naan, chaat, biryani and desserts')}
+<section class="section-tight wrap two">{pic('buffet-line.jpg', 'The weekday lunch buffet line at Tandoori Nights: saag paneer, vegetable jalfrezi, okra do piaza, chana masala and dal makhani in warming trays')}
 <div class="stack"><p class="lbl">What’s on the line</p><h2>{BUFFET_H2}</h2><div class="rows">{''.join(f'<div class="row"><b>{a}</b><span>{b}</span></div>' for a, b in BUFFET_ROWS)}</div>
 <div class="btns"><a class="btn btn-primary" href="{OPENTABLE}" rel="noopener">Reserve a table</a><a class="btn btn-outline" href="{INSTAGRAM}" rel="noopener">Today’s lineup on Instagram</a></div></div></section>
 {pic('mural-artwork.jpg', MURAL_ALT, 'band', 2172, 724, sizes='100vw')}
@@ -250,7 +249,7 @@ body = hero('Lunch buffet', 'Indian lunch buffet in Gaithersburg, Monday to Frid
 <section class="section linen"><div class="wrap side"><div class="stack"><p class="lbl">From the reviews</p><h2>What people say about lunch.</h2></div>
 <div class="two two-start">{''.join(f'<blockquote><p>“{q}”</p><span class="lbl" style="color:var(--muted)">{s}</span></blockquote>' for q, s in BUFFET_QUOTES)}</div></div></section>
 ''' + faq_html(BUFFET_FAQ, 'Buffet questions')
-urls.append(page('/lunch-buffet/', 'Indian Lunch Buffet in Gaithersburg, Mon–Fri | Tandoori Nights', BUFFET_DESC, 'buffet', body, [faq_ld(BUFFET_FAQ)], crumbs=[('Lunch buffet', '/lunch-buffet/')]))
+urls.append(page('/lunch-buffet/', 'Indian Lunch Buffet in Gaithersburg, Mon–Fri | Tandoori Nights', BUFFET_DESC, 'buffet', body, [faq_ld(BUFFET_FAQ)], 'buffet-line.jpg', crumbs=[('Lunch buffet', '/lunch-buffet/')]))
 
 # ---------------- CATERING & EVENTS ----------------
 def tray_table(head, rows):
@@ -271,7 +270,7 @@ body = f'''<section class="section-tight wrap two two-start">
 <div class="stack"><nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Catering &amp; events</span></nav>
 <h1>{CATERING_H1}</h1>{STROKE}<p style="font-size:clamp(19px,1.6vw,22px)">{CATERING_INTRO}</p>
 {tiles(CATERING_TILES)}
-<a class="lbl" href="{EZCATER}" rel="noopener">Weekday lunch drop-off? Order on ezCater, delivery 11:30–2 →</a></div>
+</div>
 {form}</section>
 <section class="section wrap stack"><h2>Three ways to cater, from a $40 tray of rice to a wedding for 200.</h2>
 <div class="three">{''.join(f'<article class="stack">{pic(img, alt) if img else ""}<h3>{h}</h3><p>{p}</p><span class="lbl">{l}</span></article>' for img, alt, h, p, l in CATERING_FORMATS)}</div></section>

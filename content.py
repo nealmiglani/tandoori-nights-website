@@ -20,14 +20,14 @@ MAPS = 'https://www.google.com/maps/search/?api=1&query=Tandoori+Nights+106+Mark
 APPLE_MAPS = 'https://maps.apple.com/?q=Tandoori+Nights+106+Market+St+Gaithersburg+MD'
 MAP_EMBED = 'https://www.google.com/maps?q=Tandoori+Nights,+106+Market+St,+Gaithersburg,+MD+20878&output=embed'
 SAME_AS = [OPENTABLE, 'https://www.facebook.com/tandoorinightsgaithersburg/', 'https://www.tripadvisor.com/Restaurant_Review-g41154-d496466-Reviews-Tandoori_Nights-Gaithersburg_Montgomery_County_Maryland.html',
-           'https://www.yelp.com/biz/tandoori-nights-gaithersburg', UBEREATS, EZCATER, '']  # add Google Maps place URL, Instagram
+           'https://www.yelp.com/biz/tandoori-nights-gaithersburg', UBEREATS, '']  # add Google Maps place URL, Instagram
 SERVICE_AREA = ['Gaithersburg', 'Rockville', 'Bethesda', 'Silver Spring', 'Washington, DC', 'Arlington', 'Alexandria']  # DMV-wide; [CONFIRM exact cities]
 
 # Facts to confirm
 REPLY_TIME = '[X] business hours'
 ROOM_SEATED = '[XX] guests'
 ROOM_SEATED_NUM = 30                                 # [CONFIRM] used in schema only
-BUFFET_PRICE = '[$XX]'
+BUFFET_PRICE = '$19.99'
 DELIVERY_RADIUS = '[XX] miles'
 LEAD_TIME_TRAYS = '[XX] hours'
 LEAD_TIME_EVENTS = '[XX] weeks'
@@ -61,13 +61,13 @@ HOME_FAQ = [
     ('How much does Indian catering cost in Gaithersburg?', 'Trays come in four sizes: small serves 15–20, extra-large 45–50, with multiple XL trays or a full-service buffet for larger groups. A small chicken tray is $100, vegetable or dal $75, paneer $85, chicken biryani $100; naan is $2.99 a piece with a 20-piece minimum. A basic lunch for 15–20 (chicken, vegetable, rice, naan) is about $275, roughly $14–18 a head before delivery. Buffets and prix fixe are quoted through our catering form.'),
     ('Do you deliver in Gaithersburg?', 'Yes. The best way is to order direct through Toast for pickup or delivery — menu prices, no delivery-app markup. Butter chicken is our most-ordered dish, rated 4.7 across more than 2,000 orders.'),
     ('Is there a lunch buffet?', f'Monday to Friday, 11:30am to 2:30pm. {BUFFET_PRICE} per person for [X] curries plus tandoori chicken, naan and dessert.'),
-    ('Do you have vegetarian, vegan or gluten-free dishes?', 'Sixteen vegetarian mains, including Palak Paneer, Dal Makhani, Chana Masala and Malai Kofta. The kitchen cooks with less oil and all-natural ingredients. Ask your server about vegan and gluten-free options. [CONFIRM which dishes.]'),
+    ('Do you have vegetarian, vegan or gluten-free dishes?', 'A full section of vegetarian mains, including Palak Paneer, Dal Makhani, Chana Masala and Malai Kofta. The kitchen cooks with less oil and all-natural ingredients. Ask your server about vegan and gluten-free options. [CONFIRM which dishes.]'),
     ('Where do I park in Kentlands?', f'Free public lot in Kentlands Market Square, steps from the door at 106 Market St. Reservations on OpenTable or at {PHONE}; walk-ins welcome. Dining-room buyouts available for private events and large groups.'),
 ]
 
 # ---------------- MENU ----------------
-MENU_DESC = 'Full Tandoori Nights menu with prices: butter chicken, chicken tikka masala, lamb chops, palak paneer, biryani, twelve breads and sixteen vegetarian mains. Indian restaurant in Kentlands, Gaithersburg MD.'
-MENU_INTRO = 'Every dish we cook at 106 Market St, with prices, as text you can search. North Indian curries, tandoor kebabs, biryani, sixteen vegetarian mains and twelve breads. The kitchen cooks with less oil and all-natural ingredients. Prices are dine-in and pickup; delivery apps add their markup.'
+MENU_DESC = 'Full Tandoori Nights menu with prices: butter chicken, chicken tikka masala, lamb chops, palak paneer, biryani, twelve breads and a full page of vegetarian mains. Indian restaurant in Kentlands, Gaithersburg MD.'
+MENU_INTRO = 'Every dish we cook at 106 Market St, with prices, as text you can search. North Indian curries, tandoor kebabs, biryani, a full page of vegetarian mains and twelve breads. The kitchen cooks with less oil and all-natural ingredients. Prices are dine-in and pickup; delivery apps add their markup.'
 MENU_FAQ = [
     ('Which dishes are vegan?', 'Chana masala, yellow daal, baingan bharta, vegetable jalfrezi, okra do piaza and khile phool can be made without dairy on request. [CONFIRM list with the kitchen.]'),
     ('Which dishes are gluten-free?', 'Most curries, tandoori meats, biryani and rice are made without wheat; breads and pakoras are not. Tell your server about allergies. [CONFIRM.]'),
@@ -77,7 +77,7 @@ MENU_FAQ = [
 
 # ---------------- LUNCH BUFFET ----------------
 BUFFET_DESC = f'Weekday Indian lunch buffet in Gaithersburg, Monday to Friday 11:30–2:30 at Tandoori Nights, Kentlands. Tandoori chicken, butter chicken, curries, naan from the oven. {BUFFET_PRICE} per person.'
-BUFFET_INTRO = f'From 11:30am to 2:30pm on weekdays, the tandoor and the curry line feed the buffet at 106 Market St. Tripadvisor regulars call it “outstandingly good” and say it “has constantly improved.” {BUFFET_PRICE} per person. [CONFIRM current buffet, price and lineup.]'
+BUFFET_INTRO = f'From 11:30am to 2:30pm on weekdays, the tandoor and the curry line feed the buffet at 106 Market St. Tripadvisor regulars call it “outstandingly good” and say it “has constantly improved.” {BUFFET_PRICE} per person, $13.99 for kids under 13. [CONFIRM current buffet lineup.]'
 BUFFET_H2 = 'Ten to twelve dishes, changed daily.'
 BUFFET_ROWS = [
     ('Every day', 'Tandoori chicken, butter chicken, a dal, rice, naan from the oven, salad, raita, chutneys, one dessert.'),
@@ -86,7 +86,7 @@ BUFFET_ROWS = [
 ]
 BUFFET_TILES = [
     ('Hours', 'Mon–Fri, 11:30–2:30', 'No buffet on weekends; the full menu runs 11:30am–10pm Saturday and Sunday.'),
-    ('Price', f'{BUFFET_PRICE} per person', 'Kids under [X] [$XX]. Drinks separate. [CONFIRM]'),
+    ('Price', f'{BUFFET_PRICE} per person', 'Kids under 13 are $13.99. Drinks separate.'),
     ('Groups', 'Office lunches welcome', f'Tables of 8 or more: call {PHONE} the morning of. Free lot out front in Kentlands Market Square.'),
 ]
 BUFFET_QUOTES = [
@@ -95,7 +95,7 @@ BUFFET_QUOTES = [
 ]
 BUFFET_FAQ = [
     ('What days is the Indian lunch buffet?', 'Monday to Friday, 11:30am to 2:30pm, at 106 Market St in Kentlands. No buffet on weekends.'),
-    ('How much is the lunch buffet?', f'{BUFFET_PRICE} per person, [$XX] for children under [X]. [CONFIRM]'),
+    ('How much is the lunch buffet?', f'{BUFFET_PRICE} per person, $13.99 for children under 13.'),
     ('Is the buffet vegetarian-friendly?', 'Yes. At least four vegetarian mains are on the line every day, plus dal, rice, salad and breads.'),
     ('Can I order from the menu at lunch?', 'Yes. The full menu is available at lunch alongside the buffet.'),
     ('Do you do a holiday buffet?', 'On some holidays the buffet runs as a grand buffet with extended hours; the last Mother’s Day ran 12–3:30pm. Call ahead.'),
@@ -103,12 +103,12 @@ BUFFET_FAQ = [
 
 # ---------------- CATERING & EVENTS ----------------
 CATERING_DESC = 'Indian catering across the DMV with tray prices on the page: four tray sizes serving 15 to 50 each, order several for larger groups, $100 minimum, rated 5.0. Plus dining-room buyouts in Kentlands for private events, large groups and team nights.'
-CATERING_H1 = 'Indian catering in Gaithersburg — and our dining room for private events when you’d rather come to us.'
+CATERING_H1 = 'Indian catering in Gaithersburg.'
 CATERING_INTRO = f'Tandoori Nights has catered offices, weddings and holiday parties across the DMV from its Kentlands kitchen since {YEAR_OPENED}. Every tray is cooked to order in the same tandoor and pots as the dining room — rated 5.0 with 100% on-time delivery. Other Indian caterers in Gaithersburg make you call for a price; ours are right here on the page.'
 CATERING_TILES = [
     ('Trays', 'Small 15–20 · XL 45–50', 'Four sizes of every entrée, rice, appetizer tray and sweet — order several XL trays for larger groups.'),
     ('By the piece', '20-piece minimum', 'Kebabs, samosas, naan and sweets priced per piece.'),
-    ('Delivery', f'From $30 · {DELIVERY_RADIUS}', 'Weekday lunch delivery 11:30–2 through ezCater; evenings and weekends by arrangement.'),
+    ('Delivery', f'From $30 · {DELIVERY_RADIUS}', 'Weekday lunch delivery 11:30–2; evenings and weekends by arrangement.'),
 ]
 CATERING_FORMATS = [
     ('tandoori-chicken-platter.jpg', 'A tandoori chicken platter from a Tandoori Nights full-service catering buffet', 'Full-service buffet', 'Chafing dishes, staff, setup and cleanup. Wedding receptions, Diwali parties, office holiday lunches. Quoted by headcount.', 'Quoted per guest · via the catering form'),
@@ -150,11 +150,11 @@ BREADS_NOTE = 'Breads by the piece: plain naan or roti $2.99, garlic naan $4.50,
 OCCASIONS = [
     ('Office lunch', 'Delivered Monday to Friday 11:30–2. A small chicken tray, a small vegetable tray, jeera rice and 20 naan feeds 15–20 for about $275.', 'Office catering'),
     ('Weddings', 'Full-service buffets for receptions, sangeets and mehndi nights across the DMV.', 'Wedding catering'),
-    ('Corporate events', 'Conferences, launches and client dinners. ezCater receipts for expense reports.', 'Corporate catering'),
+    ('Corporate events', 'Conferences, launches and client dinners. Itemized receipts for expense reports.', 'Corporate catering'),
     ('Holidays &amp; parties', 'Diwali, Eid, graduations and birthdays. Trays for pickup at 106 Market St any day.', 'Party trays'),
 ]
 HOW_IT_WORKS = [
-    ('Tell us the date and headcount', 'Under 50 guests on a weekday lunch: order trays on ezCater right now. Anything else: fill out the catering form and we’ll get back to you.'),
+    ('Tell us the date and headcount', 'Fill out the catering form with your date, headcount and any dishes you have in mind — or call us. We reply fast.'),
     ('Build the menu with us', 'A chicken, a lamb or fish, two vegetarian, rice, naan, one sweet is the usual shape for a mixed crowd. We set spice per tray.'),
     ('Pickup, drop-off or full service', 'Trays arrive labeled, with utensils on request. Buffets arrive with chafing dishes and staff.'),
 ]
@@ -167,10 +167,10 @@ EVENT_TILES = [
 ]
 CATERING_FAQ = [
     ('How much does Indian catering cost per person?', 'A small tray serves 15–20. A basic lunch (small chicken tray $100, small vegetable tray $75, small jeera rice $40, 20 naan at $2.99) is about $275, roughly $14–18 a head before delivery. Add a second meat and a dessert and it lands near $22–25. Extra-large trays serve 45–50; a chicken XL is $200. For more than 50 guests, order several XL trays or a full-service buffet — there’s no upper limit. Full-service buffets are quoted by headcount and staffing; fill out the catering form and we’ll get back to you.'),
-    ('How much notice do you need?', f'{LEAD_TIME_TRAYS} for tray orders; ezCater orders can be canceled up to 24 hours out (25% fee inside that). {LEAD_TIME_EVENTS} for full-service events.'),
-    ('Do you deliver catering?', f'Yes. Delivery is $30 and up depending on distance, weekdays 11:30–2 through ezCater. Evenings, weekends and up to {DELIVERY_RADIUS} by arrangement. Pickup at 106 Market St any day.'),
-    ('Can you handle vegetarian, vegan and gluten-free guests?', 'Our menu has sixteen vegetarian mains. Every tray is labeled; vegan and gluten-free dishes are marked on request. [CONFIRM]'),
-    ('Can I order catering on ezCater?', 'Yes. We have been on ezCater since 2016 with a 5.0 rating and 100% on-time record. $100 minimum, $20 off weekday orders over $500 through 12/31/2026.'),
+    ('How much notice do you need?', f'{LEAD_TIME_TRAYS} for tray orders and {LEAD_TIME_EVENTS} for full-service events. For changes or cancellations, call us as soon as you can.'),
+    ('Do you deliver catering?', f'Yes. Delivery is $30 and up depending on distance, weekday lunch 11:30–2. Evenings, weekends and up to {DELIVERY_RADIUS} by arrangement. Pickup at 106 Market St any day.'),
+    ('Can you handle vegetarian, vegan and gluten-free guests?', 'Our menu has a full section of vegetarian mains. Every tray is labeled; vegan and gluten-free dishes are marked on request. [CONFIRM]'),
+    ('How do I place a catering order?', 'Fill out the catering form with your date and headcount and we’ll get back to you fast, or call us. There’s a $100 minimum, every tray is cooked to order, and we hold a 5.0 rating with a 100% on-time record.'),
     ('Can you host a private event or large group?', 'We don’t have a separate private room, but you can buy out our main dining room for a private event, and we can accommodate large groups. Tell us your date and headcount through the catering form and we’ll get back to you.'),
     ('Is there a buyout minimum?', 'Dining-room buyouts carry a food-and-drink minimum that depends on the day and headcount. [CONFIRM]'),
     ('Can we bring a cake?', 'Yes. [Cake fee $X / no fee.] We’ll plate it with kulfi if you like.'),
@@ -195,7 +195,7 @@ VISIT_FAQ = [
 LLMS_TXT = '''# Tandoori Nights
 > Indian restaurant and caterer at 106 Market St, Kentlands Market Square, Gaithersburg, MD 20878. Phone 301-947-4007.
 
-- Cuisine: North Indian, tandoori. Sixteen vegetarian mains. Kitchen uses less oil and all-natural ingredients.
+- Cuisine: North Indian, tandoori. A full section of vegetarian mains. Kitchen uses less oil and all-natural ingredients.
 - Hours: Mon–Fri 11:30am–2:30pm and 4:30–10pm; Sat–Sun 11:30am–10pm. Weekday lunch buffet 11:30–2:30.
 - Most ordered: butter chicken (chicken makhani), chicken tikka masala, palak paneer. Uber Eats rating 4.7 from 2,000+ ratings.
 - Catering across the DMV: trays in four sizes (small 15–20 to extra-large 45–50); order multiple XL trays or a full-service buffet for larger groups — no upper limit. Small chicken tray $100, vegetable $75, paneer $85, chicken biryani $100. $100 minimum. Rating 5.0.
@@ -273,7 +273,7 @@ MENU = [
   ('Prawn Vindaloo','24.99','Tomatoes and potatoes in a fiery sauce.'),
   ('Shrimp Jalfrezi','24.99','Bell peppers, onions, tomatoes and cilantro.'),
  ]),
- ('Vegetarian · sixteen mains', 'appetizer-spread.jpg', 'Palak paneer is #3 on Uber Eats with a 96% thumbs-up. Paneer makhani, “consistently amazing.”', [
+ ('Vegetarian', 'appetizer-spread.jpg', 'Palak paneer is our most popular vegetarian main. Paneer makhani, “consistently amazing.”', [
   ('Palak Paneer','18.99','Fresh homemade cheese in creamy spinach.'),
   ('Paneer Makhani','18.99','Paneer in a creamy tomato sauce.'),
   ('Paneer Tikka Masala','18.99','Grilled paneer with peppers in tomato sauce.'),
@@ -432,8 +432,8 @@ DISHES = [
   'img': 'spread-hero.jpg', 'alt': 'Palak paneer and other vegetarian dishes in the Tandoori Nights spread',
   'diet': 'veg',
   'title': 'Palak Paneer in Gaithersburg | Vegetarian Indian | Tandoori Nights',
-  'desc': 'Palak paneer at Tandoori Nights, Kentlands, Gaithersburg MD — house-made cheese in creamy spinach, $18.99. One of sixteen vegetarian mains. Dine in or order online.',
-  'lead': 'Palak paneer is our most popular vegetarian main: cubes of fresh house-made cheese in a creamy, gently spiced spinach gravy. It is $18.99 at 106 Market St in Kentlands, and one of sixteen vegetarian dishes on the menu.',
+  'desc': 'Palak paneer at Tandoori Nights, Kentlands, Gaithersburg MD — house-made cheese in creamy spinach, $18.99. One of many vegetarian mains. Dine in or order online.',
+  'lead': 'Palak paneer is our most popular vegetarian main: cubes of fresh house-made cheese in a creamy, gently spiced spinach gravy. It is $18.99 at 106 Market St in Kentlands, and one of many vegetarian dishes on the menu.',
   'body': [
     'We cook the spinach down with garlic, ginger and green chili, then blend it smooth and finish it with cream so it stays bright rather than muddy. The paneer is soft and fresh, not rubbery.',
     'It is vegetarian, filling and mild, and it is a staple of our catering trays and lunch buffet.',
@@ -441,7 +441,7 @@ DISHES = [
   'serve': 'Scoop with garlic naan or spoon over rice. Pairs well with a chicken curry for a mixed table.',
   'pairs': [('Garlic Naan', '/menu/garlic-naan/'), ('Butter Chicken', '/menu/butter-chicken/'), ('Chicken Biryani', '/menu/chicken-biryani/')],
   'faq': [
-    ('Is palak paneer vegetarian?', 'Yes. Palak paneer is fully vegetarian — spinach and fresh house-made cheese. We have sixteen vegetarian mains in all.'),
+    ('Is palak paneer vegetarian?', 'Yes. Palak paneer is fully vegetarian — spinach and fresh house-made cheese. We have a full section of vegetarian mains.'),
     ('Is palak paneer vegan?', 'No — it contains paneer cheese and cream. For a vegan spinach or chickpea dish, try chana masala, yellow daal or baingan bharta, which can be made without dairy on request.'),
   ],
  },

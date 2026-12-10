@@ -256,8 +256,8 @@ def tray_table(head, rows):
     return f'<div class="tray-head"><span>{head}</span><span>Small</span><span>Med</span><span>Large</span><span>XL</span></div>' + ''.join(
         f'<div class="tray"><div><span class="n">{r[0]}</span>{f"<i>{r[1]}</i>" if r[1] else ""}</div>' + ''.join(f'<span class="price">{p}</span>' for p in r[2:]) + '</div>' for r in rows)
 pieces = f'<div class="piece-head"><span>Appetizers by the piece · min 20</span><span>Each</span></div>' + ''.join(f'<div class="piece"><span>{n}</span><span class="price">{p}</span></div>' for n, p in PIECES)
-form = f'''<form id="quote" class="quote" name="catering" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
-<input type="hidden" name="form-name" value="catering"><p class="sr"><label>Leave blank: <input name="company"></label></p>
+form = f'''<form id="quote" class="quote" name="catering" method="POST" action="/api/catering">
+<p class="sr" aria-hidden="true"><label>Leave this field blank<input name="company" tabindex="-1" autocomplete="off"></label></p>
 <h2 style="font-size:32px">Get a catering quote</h2><p style="font-size:17px">For weekends, evenings, buffets, dining-room buyouts, and anything over 50 guests. We reply within {REPLY_TIME}.</p>
 <div class="pair"><label>Event date<input type="date" name="date" required></label><label>Guests<input type="number" name="guests" min="1" placeholder="50" required></label></div>
 <label>Type of event<select name="event"><option>Office lunch</option><option>Corporate event</option><option>Wedding or celebration</option><option>Birthday or party</option><option>Holiday gathering</option></select></label>

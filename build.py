@@ -44,6 +44,7 @@ def restaurant_ld():
     return {"@context": "https://schema.org", "@type": "Restaurant", "@id": SITE + "/#restaurant", "name": "Tandoori Nights",
             "url": SITE, "image": SITE + "/images/spread-hero.jpg", "logo": SITE + "/images/logo.png", "telephone": PHONE_E164,
             "servesCuisine": ["Indian", "North Indian", "Tandoori"], "priceRange": "$$",
+            "paymentAccepted": "Cash, Credit Card, Debit Card", "currenciesAccepted": "USD", "hasMap": MAPS,
             "address": {"@type": "PostalAddress", "streetAddress": ADDRESS_1, "addressLocality": CITY, "addressRegion": STATE, "postalCode": ZIP, "addressCountry": "US"},
             "geo": {"@type": "GeoCoordinates", "latitude": LAT, "longitude": LNG},
             "hasMenu": SITE + "/menu/", "acceptsReservations": OPENTABLE, "menu": SITE + "/menu/",
@@ -141,8 +142,8 @@ body = f'''
 {pic('spread-hero.jpg', HERO_ALT, 'hero-bg', 1800, 1350, eager=True, sizes='100vw')}
 <div class="hero-scrim" aria-hidden="true"></div>
 <div class="hero-inner">
-<p class="lbl hero-eyebrow">Indian restaurant in Kentlands Market Square · Gaithersburg, MD</p>
-<h1 class="hero-quote">“{HERO_QUOTE}”</h1>{STROKE}
+<h1 class="lbl hero-eyebrow">Indian Restaurant in Kentlands Market Square · Gaithersburg, MD</h1>
+<p class="hero-quote">“{HERO_QUOTE}”</p>{STROKE}
 <p class="lbl hero-src">{HERO_QUOTE_SRC}</p>
 <p class="hero-intro">{HOME_INTRO}</p>
 <div class="btns"><a class="btn btn-primary" href="{TOAST}" rel="noopener">Start an order</a><a class="btn btn-ghost" href="{OPENTABLE}" rel="noopener">Book a table</a><a class="lbl hero-cat" href="/catering/">Catering →</a></div>
@@ -292,7 +293,7 @@ cat_ld = {"@context": "https://schema.org", "@type": "Service", "@id": SITE + "/
               {"@type": "Offer", "itemOffered": {"@type": "Product", "name": f"{r[0]} tray (small, serves 15–20)"}, "price": r[2].strip('$'), "priceCurrency": "USD"} for r in ENTREES + RICE]}}
 venue_ld = {"@context": "https://schema.org", "@type": "EventVenue", "name": "Tandoori Nights dining room", "url": SITE + "/catering/#private-events",
             "address": {"@type": "PostalAddress", "streetAddress": ADDRESS_1, "addressLocality": CITY, "addressRegion": STATE, "postalCode": ZIP}}
-urls.append(page('/catering/', 'Indian Catering in Gaithersburg, MD | Tray Prices & Private Events | Tandoori Nights', CATERING_DESC, 'catering', body, [cat_ld, venue_ld, faq_ld(CATERING_FAQ)], 'appetizer-spread.jpg', crumbs=[('Catering &amp; events', '/catering/')]))
+urls.append(page('/catering/', 'Indian Catering in Gaithersburg & the DMV | Tandoori Nights', CATERING_DESC, 'catering', body, [cat_ld, venue_ld, faq_ld(CATERING_FAQ)], 'appetizer-spread.jpg', crumbs=[('Catering &amp; events', '/catering/')]))
 
 # ---------------- HOURS & DIRECTIONS ----------------
 body = hero('Hours &amp; directions', 'Hours, parking and directions to Tandoori Nights, Kentlands.', VISIT_INTRO) + f'''
@@ -309,7 +310,7 @@ body = hero('Hours &amp; directions', 'Hours, parking and directions to Tandoori
 urls.append(page('/hours-directions/', 'Hours, Parking & Directions | Tandoori Nights, Kentlands Gaithersburg', VISIT_DESC, 'visit', body, [faq_ld(VISIT_FAQ)], 'dining-room-mural.jpg', crumbs=[('Hours &amp; directions', '/hours-directions/')]))
 
 # ---------------- THANKS / 404 ----------------
-page('/thanks/', 'Thanks | Tandoori Nights', 'We got your catering request.', 'catering', hero('Thanks', 'Got it. We’ll be in touch.', f'We reply to catering and private-event requests within {REPLY_TIME}. Need it sooner? Call <a href="tel:{PHONE_E164}">{PHONE}</a>.'))
+page('/thanks/', 'Thanks | Tandoori Nights', 'We got your catering request.', 'catering', hero('Thanks', 'Got it. We’ll be in touch.', f'We reply to catering and private-event requests within {REPLY_TIME}. Need it sooner? Call <a href="tel:{PHONE_E164}">{PHONE}</a>.', f'<div class="btns"><a class="btn btn-primary" href="{TOAST}" rel="noopener">Order online</a><a class="btn btn-outline" href="/menu/">See the menu</a></div>'))
 page('/404/', 'Page not found | Tandoori Nights', 'That page has moved.', 'home', hero('Not found', 'That page isn’t here.', 'Try the <a href="/menu/">menu</a>, <a href="/catering/">catering</a>, or <a href="/hours-directions/">hours &amp; directions</a>.'))
 h404 = open(os.path.join(OUT, '404', 'index.html')).read().replace('../', './')
 open(os.path.join(OUT, '404.html'), 'w').write(h404); shutil.rmtree(os.path.join(OUT, '404'))

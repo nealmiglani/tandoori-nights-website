@@ -36,7 +36,7 @@ HOURS_TABLE = '''<table class="hours"><caption class="lbl">Hours</caption>
 <tr><th scope="row">Saturday – Sunday</th><td>11:30am–10pm</td></tr></table>'''
 
 # ---------------- HOME ----------------
-HOME_DESC = 'Indian restaurant in Kentlands Market Square, Gaithersburg MD. Butter chicken rated 4.7 across 2,000+ orders, tandoori lamb chops, a weekday lunch buffet, and Indian catering across the DMV for any size. Dine in, order online, or cater.'
+HOME_DESC = 'Indian restaurant in Kentlands, Gaithersburg MD. Butter chicken rated 4.7, tandoori lamb chops, a weekday lunch buffet and DMV catering. Dine in or order online.'
 HERO_ALT = 'A Tandoori Nights spread: butter chicken, palak paneer, tandoori chicken on a sizzling platter, chicken 65, shrimp salad, naan, samosa chaat, biryani, dal makhani, kheer and gulab jamun'
 MURAL_ALT = 'The mural on the Tandoori Nights dining room wall: a sleeping woman with green hair, a lotus, and a starry blue sky'
 HERO_QUOTE = 'Some of the best Indian food I’ve had this side of the Atlantic.'
@@ -63,7 +63,7 @@ HOME_FAQ = [
 ]
 
 # ---------------- MENU ----------------
-MENU_DESC = 'Full Tandoori Nights menu with prices: butter chicken, chicken tikka masala, lamb chops, palak paneer, biryani, twelve breads and a full page of vegetarian mains. Indian restaurant in Kentlands, Gaithersburg MD.'
+MENU_DESC = 'Tandoori Nights menu with prices — butter chicken, chicken tikka masala, lamb chops, palak paneer, biryani, breads and vegetarian mains. Kentlands, Gaithersburg MD.'
 MENU_INTRO = 'Every dish we cook at 106 Market St, with prices, as text you can search. North Indian curries, tandoor kebabs, biryani, a full page of vegetarian mains and twelve breads. The kitchen cooks with less oil and all-natural ingredients. Prices are dine-in and pickup; delivery apps add their markup.'
 MENU_FAQ = [
     ('Which dishes are vegan?', 'Chana masala, yellow daal, baingan bharta, vegetable jalfrezi, okra do piaza and khile phool can be made without dairy on request. Ask your server to be sure.'),
@@ -73,7 +73,7 @@ MENU_FAQ = [
 ]
 
 # ---------------- LUNCH BUFFET ----------------
-BUFFET_DESC = f'Weekday Indian lunch buffet in Gaithersburg, Monday to Friday 11:30–2:30 at Tandoori Nights, Kentlands. Tandoori chicken, butter chicken, curries, naan from the oven. {BUFFET_PRICE} per person.'
+BUFFET_DESC = f'Weekday Indian lunch buffet in Kentlands, Gaithersburg — Mon–Fri 11:30–2:30 at Tandoori Nights. Curries, tandoori chicken, naan from the oven. {BUFFET_PRICE}, $13.99 kids.'
 BUFFET_INTRO = f'Weekdays 11:30am–2:30pm, the tandoor and curry line feed the buffet at 106 Market St. {BUFFET_PRICE} per person, $13.99 for kids under 13.'
 BUFFET_H2 = 'Ten to twelve dishes, changed daily.'
 BUFFET_ROWS = [
@@ -99,7 +99,7 @@ BUFFET_FAQ = [
 ]
 
 # ---------------- CATERING & EVENTS ----------------
-CATERING_DESC = 'Indian catering across the DMV with tray prices on the page: four tray sizes serving 15 to 50 each, order several for larger groups, $100 minimum, rated 5.0. Plus dining-room buyouts in Kentlands for private events, large groups and team nights.'
+CATERING_DESC = 'Indian catering across the DMV — real tray prices on the page, four sizes, $100 minimum, rated 5.0. Plus Kentlands dining-room buyouts for private events.'
 CATERING_H1 = 'Indian catering in Gaithersburg.'
 CATERING_INTRO = f'Catering offices, weddings and holiday parties across the DMV from our Kentlands kitchen since {YEAR_OPENED}. Every tray is cooked to order — rated 5.0 with a 100% on-time record. Other caterers make you call for a price; ours are right here.'
 CATERING_TILES = [
@@ -174,7 +174,7 @@ CATERING_FAQ = [
 ]
 
 # ---------------- HOURS & DIRECTIONS ----------------
-VISIT_DESC = 'Tandoori Nights hours, parking and directions. 106 Market St in Kentlands Market Square, Gaithersburg MD 20878. Lunch and dinner Monday to Friday, 11:30am–10pm weekends. Free lot out front.'
+VISIT_DESC = 'Tandoori Nights hours, parking and directions — 106 Market St, Kentlands, Gaithersburg MD 20878. Lunch & dinner Mon–Fri, 11:30am–10pm weekends. Free lot out front.'
 VISIT_INTRO = 'We’re at 106 Market St in Kentlands Market Square, Gaithersburg, MD 20878, with a free public lot out front. Lunch and dinner Monday to Friday, straight through on weekends.'
 VISIT_TILES = [
     ('Parking', 'Free lot in Kentlands Market Square', 'Public lot steps from the door, plus street parking on Market St.'),
@@ -339,7 +339,7 @@ DISHES = [
   'img': 'butter-chicken.jpg', 'alt': 'Butter chicken (chicken makhani) at Tandoori Nights in Kentlands, Gaithersburg',
   'diet': None,
   'title': 'Butter Chicken (Chicken Makhani) in Gaithersburg | Tandoori Nights',
-  'desc': 'Butter chicken at Tandoori Nights, 106 Market St, Kentlands, Gaithersburg MD — tandoor-grilled chicken in a creamy tomato-butter sauce, $19.99. Dine in or order online direct.',
+  'desc': 'Butter chicken at Tandoori Nights, Kentlands, Gaithersburg MD — tandoor-grilled chicken in a creamy tomato-butter sauce, $19.99. Dine in or order online.',
   'lead': 'Butter chicken — chicken makhani — is the dish Gaithersburg orders from us most: tandoor-grilled chicken folded into a creamy tomato and butter sauce, rated 4.7 across 2,000+ orders. It is $19.99, served at 106 Market St in Kentlands.',
   'body': [
     'We start with the same chicken that goes on our tandoori platter — marinated in yogurt and freshly ground spices, then cooked in the clay oven until it takes on a little char. That smokiness is what separates a real butter chicken from a sweet, flat one.',
